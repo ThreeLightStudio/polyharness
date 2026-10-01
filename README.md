@@ -1,5 +1,8 @@
 # PolyHarness
 
+
+> **Status:** Maintenance has ended. This repository is retained as a research reference; the GitHub repository is not archived.
+
 [한국어](README.ko.md)
 
 **View the published experiment page:** https://threelightstudio.github.io/polyharness/
@@ -21,7 +24,7 @@ Korean user prompt
 
 The proxy exposes an OpenAI-compatible `/v1/chat/completions` endpoint. In mock mode it can be tested without API keys, Ollama, or a remote LLM.
 
-## Current Result
+## Recorded benchmark result (June 8, 2026)
 
 The latest recorded Ollama benchmark was generated on `2026-06-08T23:20:29`.
 
@@ -31,7 +34,7 @@ The latest recorded Ollama benchmark was generated on `2026-06-08T23:20:29`.
 - Median prompt-token reduction: `11.27%`
 - Average total-token reduction: `7.33%`
 
-These numbers are specific to the tested model, prompts, repeat levels, and measurement setup. Total-token savings are less stable than prompt-token savings because generated answer length can vary.
+These numbers are specific to the tested model, prompts, repeat levels, and measurement setup. Total-token savings are less stable than prompt-token savings because generated answer length can vary. The June 8 run used Ollama with `gemma4:26b-a4b-it-q4_K_M`, 20 synthetic prompt pairs, and repeat levels 1, 3, and 6 (120 raw calls / 60 paired comparisons). The benchmark calls Ollama directly; it does not measure the FastAPI proxy path. See [benchmark setup and artifacts](docs/benchmarks/README.md).
 
 ## Repository Layout
 
